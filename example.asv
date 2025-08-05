@@ -1,0 +1,24 @@
+x=5; 
+y=10; 
+
+z=x+y; %15
+
+row_vector = [1 2 3 4];
+column_vector = [1; 2; 3; 4];
+matrix = [1 2; 3 4];
+
+row_vector_index_1 = row_vector(1);
+column_vector_index_2 = column_vector(2);
+matrix_row_1_column_2 = matrix(1, 2);
+
+total_row_vector_sum = sum(row_vector);
+total_column_vector_sum = sum(column_vector);
+
+average_of_row_vector = mean(row_vector);
+average_of_column_vector = mean(column_vector);
+
+row_vector_minimum_value = min(row_vector);
+maximum_value_in_column_vector = max(column_vector);
+
+number_of_elements_in_matrix = length(matrix);
+matrix_size
